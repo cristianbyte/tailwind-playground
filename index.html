@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doc</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-black p-4 text-gray-500">
+    <!-- Header -->
+    <header>
+      <div>
+        <h1>Monitoreo Multi-Banca de Servicios</h1>
+        <p>Estado en tiempo real por banco y servicio</p>
+      </div>
+
+      <div>
+        <button aria-label="Activar notificaciones">
+          🔔 Activar notificaciones
+        </button>
+      </div>
+    </header>
+
+    <!-- Global Summary -->
+    <section id="resumen-general">
+      <div>
+        <span>Bancos monitoreados</span>
+        <strong>4</strong>
+      </div>
+
+      <div>
+        <span>Servicios operacionales</span>
+        <div data-progress>
+          <div data-progress-bar></div>
+        </div>
+        <strong>83%</strong>
+      </div>
+
+      <div>
+        <span>Última actualización</span>
+        <time datetime="2025-12-16T20:21">2025-12-16 20:21h</time>
+      </div>
+    </section>
+
+    <!-- Main Matrix Panel -->
+    <section id="panel-matriz">
+      <!-- Matrix Header -->
+      <div data-matrix-header>
+        <div>Banco / Servicio</div>
+        <div>Login App</div>
+        <div>PSE</div>
+        <div>Transferencias</div>
+        <div>Retiros</div>
+        <div>Tarjetas</div>
+        <div>Pagos QR</div>
+      </div>
+
+      <!-- Bancolombia -->
+      <div data-bank-row data-pinned="true">
+        <div>📌 Bancolombia</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="down">🔴</div>
+        <div data-status="operational">🟢</div>
+      </div>
+
+      <!-- Nequi -->
+      <div data-bank-row data-pinned="true">
+        <div>📌 Nequi</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="down">🔴</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="operational">🟢</div>
+      </div>
+
+      <!-- BBVA -->
+      <div data-bank-row>
+        <div>BBVA</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="down">🔴</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="operational">🟢</div>
+      </div>
+
+      <!-- Davivienda -->
+      <div data-bank-row>
+        <div>Davivienda</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="operational">🟢</div>
+        <div data-status="unknown">⚪</div>
+      </div>
+    </section>
+
+    <!-- Popular Banks Slider -->
+    <section id="bancos-populares">
+      <header>
+        <h2>Bancos Populares</h2>
+        <div>
+          <button aria-label="Anterior">‹</button>
+          <button aria-label="Siguiente">›</button>
+        </div>
+      </header>
+
+      <div data-slider>
+        <article data-bank-card>
+          <h3>Banco de Bogotá</h3>
+          <p>Todos los servicios operacionales</p>
+          <button>＋ Añadir al panel</button>
+        </article>
+
+        <article data-bank-card>
+          <h3>Banco de Occidente</h3>
+          <p>Algunos servicios afectados</p>
+          <button>＋ Añadir al panel</button>
+        </article>
+
+        <article data-bank-card>
+          <h3>AV Villas</h3>
+          <p>Todos los servicios operacionales</p>
+          <button>＋ Añadir al panel</button>
+        </article>
+
+        <article data-bank-card>
+          <h3>Banco Popular</h3>
+          <p>Todos los servicios operacionales</p>
+          <button>＋ Añadir al panel</button>
+        </article>
+
+        <article data-bank-card>
+          <h3>Scotiabank Colpatria</h3>
+          <p>Servicios fuera de línea</p>
+          <button>＋ Añadir al panel</button>
+        </article>
+      </div>
+    </section>
+  </body>
+</html>
